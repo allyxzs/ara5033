@@ -1,0 +1,33 @@
+{
+ "n": 5033,
+ "name": "Original Characters Guide",
+ "function": "Interactive original characters guide with educational guidance, myths and truths and FAQs",
+ "palette": "#fb8500",
+ "layout": "page",
+ "port": 50330,
+ "defaults": [
+  24.0,
+  6.0,
+  1.0,
+  7.0
+ ],
+ "result": [
+  18.0,
+  2.57,
+  13.0,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (original characters)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"48\" cy=\"40\" r=\"17\" fill=\"none\" stroke=\"#fb8500\" stroke-width=\"6\"/><circle cx=\"42\" cy=\"37\" r=\"3\" fill=\"#fb8500\"/><circle cx=\"55\" cy=\"37\" r=\"3\" fill=\"#fb8500\"/><path d=\"M40 49 q8 7 16 0 M30 96 q4-26 18-26 q14 0 18 26 M84 34 l5 12 12 2-9 8 3 12-11-7-11 7 3-12-9-8 12-2 Z\" fill=\"none\" stroke=\"#fb8500\" stroke-width=\"5\" stroke-linejoin=\"round\"/></svg>"
+}
