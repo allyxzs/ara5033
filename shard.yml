@@ -1,0 +1,10 @@
+name: ara5033
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Original Characters Guide — Interactive original characters guide with educational guidance, myths and truths and FAQs (ARA 5033, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5033:
+    main: src/main.cr
